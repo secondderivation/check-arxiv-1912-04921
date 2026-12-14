@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1912.04921v3"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1912-04921
+references:
+  - type: article
+    title: "CMB distance priors revisited: effects of dark energy dynamics, spatial curvature, primordial power spectrum, and neutrino parameters"
+    authors:
+      - name: "Z. Zhai"
+      - name: "C.-G. Park"
+      - name: "Y. Wang"
+      - name: "B. Ratra"
+    doi: 10.1088/1475-7516/2020/07/009
+    url: https://arxiv.org/abs/1912.04921v3

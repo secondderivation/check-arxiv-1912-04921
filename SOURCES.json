@@ -1,0 +1,100 @@
+{
+  "paper": "1912.04921v3",
+  "doi": "10.1088/1475-7516/2020/07/009",
+  "checked": "2026-12-08T08:45:31+00:00",
+  "paper_files": [
+    {
+      "name": "1912.04921v3.pdf",
+      "url": "https://arxiv.org/pdf/1912.04921v3",
+      "sha256": "68b8226bcbc0d96adc8d482fc6ba6c37fde22b6afde99d0e268c40e60e54e9a5"
+    },
+    {
+      "name": "1912.04921v3-src.tar.gz",
+      "url": "https://arxiv.org/src/1912.04921v3",
+      "sha256": "934e1d82c129c414f4c02703de2c84b545cdb3f8b6f0af476c540f42d0cd5c7c"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing.inputparams",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "862ce7b3fa7abae17ebfa7a5d361db34f9ac4f66046794c2c75b18ac022a1498"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing.paramnames",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "3b99f523fe4784ee31ad4dd5203cefd54592566646276a1bb77ec07d266751cf"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing.properties.ini",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "064fff7d2cf5a5763f2f65ace9d657af6a877ca9edeadd088e8014b0a0a2641e"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing.ranges",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "4ea80c3919ed653e476263d2b14661ebe8a151578282073d9db0f0d7ef265cf5"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing_1.txt",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "20785c82acdddcf8f53d09eadc28d862cdce954ddfa56a2d091b06335910001f"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing_2.txt",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "a553b58550e13ef5a2dec7cb133339affd43582d82002b57c14e883f59740315"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing_3.txt",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "960fa125ed7e546fb41a847aba3eb6206f104c5bad782a45c290acb6c073b1da"
+    },
+    {
+      "name": "base_nnu_mnu_plikHM_TT_lowl_lowE_post_lensing_4.txt",
+      "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+      "sha256": "da41a5b408a2fa47847816b14d7af0e70ee76d0ba28ccc4aca7ae88c764e6279"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "e156de22ca14ba7f70493b0edeffb96022f9f0e0",
+      "sha256": "48d787cbf80f2fa5420df8d80afc4516dfb13a62e141252ac7979d71465f7d7b",
+      "date": "2026-12-08T12:00:30+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1.md",
+      "revision": "d894e616fee4d2ef58ce7908ebfd2d7f5e02f107",
+      "sha256": "0a78280f4a28ba79584d5b919846c6e0a75fe2c873bfbddd909e56010314956d",
+      "date": "2026-12-08T13:14:05+00:00"
+    }
+  ],
+  "original_routines": {
+    "file": "zhai_prior.py",
+    "revision": "d894e616fee4d2ef58ce7908ebfd2d7f5e02f107",
+    "sha256": "d8c6fda099ca470d56411f57698160f8f3807ef1e7ae1a9efbd011b0fdab6e03",
+    "date": "2026-12-08T13:14:05+00:00"
+  },
+  "summary_sources": [
+    {
+      "file": "c2.json",
+      "revision": "c464adac6a2eb848ad9a70386e4f35e290974e82",
+      "sha256": "b6271c344c201dd1fb73fd85b364e846480a884643f2c5f3b19b62b68decb084",
+      "date": "2026-12-09T09:13:10+00:00"
+    },
+    {
+      "file": "c3.json",
+      "revision": "c464adac6a2eb848ad9a70386e4f35e290974e82",
+      "sha256": "6097a9f005aff175bc816f4185f5faf5a364a4ceafb125e404e2670b7c6ddc18",
+      "date": "2026-12-09T09:13:10+00:00"
+    },
+    {
+      "file": "c4.json",
+      "revision": "c464adac6a2eb848ad9a70386e4f35e290974e82",
+      "sha256": "2370b6ebec1ed32911d50b763a1b6c73027de43bd0b9d1b12eb8746bacf4b53d",
+      "date": "2026-12-09T09:13:10+00:00"
+    }
+  ],
+  "values_sha256": "664fe5aa2db838b34240019811f60f3268380c32c0cffe2bddf0f19f9e93c331"
+}
